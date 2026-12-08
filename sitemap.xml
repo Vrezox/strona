@@ -17,4 +17,14 @@
     <loc>https://www.rachunkowoscjureczko.com/aktualnosci/</loc>
   </url>
 
+  <!-- Artykuł ads -->
+  <url>
+    <loc>https://www.rachunkowoscjureczko.com/aktualnosci/artykuly/google-ads-meta-ads-rozliczenie-podatkowe-2026.html</loc>
+  </url>
+  
+  <!-- Artykuł działalność nierejestrowana -->
+  <url>
+    <loc>https://www.rachunkowoscjureczko.com/aktualnosci/artykuly/dzialalnosc-nierejestrowana-2026.html</loc>
+  </url>
+
 </urlset>
